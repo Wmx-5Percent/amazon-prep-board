@@ -1001,6 +1001,42 @@
     "Python：in 查的是 key；defaultdict(int, {0: 1}) 可以带初始值，int 不能省；set 去重平均 O(n)"
    ],
    "topic": "前缀和"
+  },
+  {
+   "date": "2026-12-23",
+   "head": "滑动窗口专题：重做 3、424",
+   "next": "下一题是 76 Minimum Window Substring。",
+   "problems": [
+    {
+     "no": "3",
+     "pattern": "滑动窗口加窗口内计数，刚进来的字符次数大于 1，就从左边缩到它只剩 1 次",
+     "stuck": [
+      "缩窗口时只在 s[left] 等于 s[right] 时才减次数，其他离开的字符没减，计数和真实窗口对不上，baaabca 算出 2，应该是 3",
+      "不能用 len(window) 当窗口长度：次数减到 0 的 key 还在，它数的是出现过的字符种类"
+     ],
+     "title": "Longest Substring Without Repeating Characters（重做）",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+     "no": "424",
+     "pattern": "滑动窗口加窗口内计数，窗口长度减去出现最多的次数，超过 k 就缩",
+     "stuck": [
+      "思路是自己推出来的：保留出现最多的字符，改掉其他的",
+      "缩窗口写成了 if，只缩一次不够，要用 while",
+      "要先减次数、移动 left，再重算最多的次数和窗口长度，顺序反了就是旧值",
+      "优化版里最多的次数可以不往下更新，但窗口长度必须更新，否则条件一直成立，left 会越界"
+     ],
+     "title": "Longest Repeating Character Replacement（重做）",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+    }
+   ],
+   "status": "12 月 23 日，重做了 3 和 424，都已通过。下面是这次卡在哪里。",
+   "themes": [
+    "计数的定义要和窗口对得上：left 每右移一步，就要减掉离开的那个字符",
+    "缩窗口用 while，不用 if，这次又错了一遍",
+    "存在变量里的窗口长度不会自动变，left 动了就要重算，或者直接把 right - left 写进条件"
+   ],
+   "topic": "滑动窗口"
   }
  ],
  "later": []
