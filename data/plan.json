@@ -54,6 +54,58 @@
  "steps": [
   {
    "group": "t1",
+   "name": "滑动窗口与双指针",
+   "blocks": [
+    {
+     "id": "lc3",
+     "kind": "lc",
+     "short": "3",
+     "title": "3 Longest Substring Without Repeating",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+     "id": "lc424",
+     "kind": "lc",
+     "short": "424",
+     "title": "424 Longest Repeating Character Replacement",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "note": "窗口长度减最高频次数不超过 k"
+    },
+    {
+     "id": "lc76",
+     "kind": "lc",
+     "short": "76",
+     "title": "76 Minimum Window Substring",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "note": "need 与 valid 达标计数，收缩最小合法窗口"
+    },
+    {
+     "id": "lc11",
+     "kind": "lc",
+     "short": "11",
+     "title": "11 Container With Most Water",
+     "url": "https://leetcode.com/problems/container-with-most-water/"
+    },
+    {
+     "id": "lc15",
+     "kind": "lc",
+     "short": "15",
+     "title": "15 3Sum",
+     "url": "https://leetcode.com/problems/3sum/",
+     "note": "排序加外层固定、内层双指针，三处去重防漏解与死循环"
+    },
+    {
+     "id": "lc42",
+     "kind": "lc",
+     "short": "42",
+     "title": "42 Trapping Rain Water",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "note": "左右双指针维护 left_max 与 right_max，谁小结算谁"
+    }
+   ]
+  },
+  {
+   "group": "t1",
    "name": "网格与图搜索",
    "blocks": [
     {
@@ -152,58 +204,6 @@
      "title": "238 Product of Array Except Self",
      "url": "https://leetcode.com/problems/product-of-array-except-self/",
      "note": "前后缀乘积，O(1) 额外空间"
-    }
-   ]
-  },
-  {
-   "group": "t1",
-   "name": "滑动窗口与双指针",
-   "blocks": [
-    {
-     "id": "lc3",
-     "kind": "lc",
-     "short": "3",
-     "title": "3 Longest Substring Without Repeating",
-     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
-    },
-    {
-     "id": "lc424",
-     "kind": "lc",
-     "short": "424",
-     "title": "424 Longest Repeating Character Replacement",
-     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
-     "note": "窗口长度减最高频次数不超过 k"
-    },
-    {
-     "id": "lc76",
-     "kind": "lc",
-     "short": "76",
-     "title": "76 Minimum Window Substring",
-     "url": "https://leetcode.com/problems/minimum-window-substring/",
-     "note": "need 与 valid 达标计数，收缩最小合法窗口"
-    },
-    {
-     "id": "lc11",
-     "kind": "lc",
-     "short": "11",
-     "title": "11 Container With Most Water",
-     "url": "https://leetcode.com/problems/container-with-most-water/"
-    },
-    {
-     "id": "lc15",
-     "kind": "lc",
-     "short": "15",
-     "title": "15 3Sum",
-     "url": "https://leetcode.com/problems/3sum/",
-     "note": "排序加外层固定、内层双指针，三处去重防漏解与死循环"
-    },
-    {
-     "id": "lc42",
-     "kind": "lc",
-     "short": "42",
-     "title": "42 Trapping Rain Water",
-     "url": "https://leetcode.com/problems/trapping-rain-water/",
-     "note": "左右双指针维护 left_max 与 right_max，谁小结算谁"
     }
    ]
   },
@@ -932,6 +932,75 @@
     "Python：原地修改的方法返回 None（sort、append、reverse）；切片用冒号；max 作用在 dict 上，比较的是 key"
    ],
    "topic": "网格搜索"
+  },
+  {
+   "date": "2026-12-23",
+   "head": "前缀和专题：560、525、523、238（附重做的 128）",
+   "next": "下一个专题是滑动窗口和双指针，先做 424 和 76。",
+   "problems": [
+    {
+     "no": "560",
+     "pattern": "前缀和加哈希表，查前面有几个 current - k，value 存出现次数，初始化 {0: 1}",
+     "stuck": [
+      "不懂为什么找 current - k 而不是找 k：表里存的是从头加起的总和，要扣掉前面那一截，剩下的才是 k",
+      "担心累加会重复计数：每个终点只走一次，起点和终点有一个不同就是不同的子数组，不会重复",
+      "{0: 1} 负责从第一个数开始的子数组。删掉它，每次 current 等于 k 都会漏一段，不一定只漏一段"
+     ],
+     "title": "Subarray Sum Equals K",
+     "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+    },
+    {
+     "no": "525",
+     "pattern": "把 0 当成 -1，前缀和相同就说明中间 0 和 1 一样多，value 存第一次出现的下标，初始化 {0: 0}",
+     "stuck": [
+      "第一次提交答案错误：每次都更新下标，把最早的覆盖了。求最长，只能存第一次出现的下标",
+      "想过把下标当 key：那样每次查找都要扫一遍。要拿什么去查，就把什么放在 key 上"
+     ],
+     "title": "Contiguous Array",
+     "url": "https://leetcode.com/problems/contiguous-array/"
+    },
+    {
+     "no": "523",
+     "pattern": "前缀和对 k 取余，余数相同的两个前缀和相减就是 k 的倍数，value 存余数第一次出现的下标",
+     "stuck": [
+      "不懂为什么找相同的余数：不知道是 k 的几倍，所以定不下具体的数，只能定下余数，余数相减正好抵消",
+      "距离不用存，用现在的下标减存的下标。单个数本身是 k 的倍数时距离是 1，不够 2 个数，不返回也不更新下标",
+      "以为前缀和自己是 k 的倍数才算：子数组不一定从第一个数开始，[23, 2, 6, 4] 里的 [2, 6, 4] 就符合"
+     ],
+     "title": "Continuous Subarray Sum",
+     "url": "https://leetcode.com/problems/continuous-subarray-sum/"
+    },
+    {
+     "no": "238",
+     "pattern": "左边的积乘右边的积，两个数组可以压缩成两个滚动变量，额外空间 O(1)",
+     "stuck": [
+      "自己写出了前缀积加后缀积两个数组的版本",
+      "压缩时注意顺序：先写 ans[i]，再把 nums[i] 乘进去，否则会把自己也算进去"
+     ],
+     "title": "Product of Array Except Self",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/"
+    },
+    {
+     "no": "128",
+     "pattern": "转成 set，只从每段的起点（num - 1 不在 set 里）往上数，O(n)",
+     "stuck": [
+      "又忘了只从起点开始数，每个数都往后数一遍，超时",
+      "先排序再转 set 是白排的，set 不保留顺序",
+      "要遍历 set，不是 nums，否则重复的起点会把整段反复数"
+     ],
+     "title": "Longest Consecutive Sequence（重做）",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    }
+   ],
+   "status": "12 月 23 日，和 Claude 一起过了 4 道前缀和、前缀积的题，又重做了 128。下面是每道卡在哪里。",
+   "themes": [
+    "前缀和加哈希表的框架：站在当前终点，推出前面那一截该是什么，再去表里查",
+    "value 存什么看题目问什么：问有几段就存次数，问最长或长度就存第一次出现的下标",
+    "能不能提前返回也看题目问什么：问有没有，找到一个就能返回；问几段或最长，要走完",
+    "前缀和表里 0 的初始值，负责从第一个数开始的子数组",
+    "Python：in 查的是 key；defaultdict(int, {0: 1}) 可以带初始值，int 不能省；set 去重平均 O(n)"
+   ],
+   "topic": "前缀和"
   }
  ],
  "later": []
