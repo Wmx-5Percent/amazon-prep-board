@@ -1,0 +1,938 @@
+{
+ "planVersion": 2,
+ "start": "2026-12-19",
+ "end": "2027-01-17",
+ "perDay": 3,
+ "light": {
+  "2026-12-25": 1
+ },
+ "status": "面试准备中，每天 3 块，先刷核心区和带斜纹的题。",
+ "stages": [
+  {
+   "name": "交 OA",
+   "state": "done"
+  },
+  {
+   "name": "照片核验",
+   "state": "done"
+  },
+  {
+   "name": "等通知",
+   "state": "done"
+  },
+  {
+   "name": "面试",
+   "state": "now"
+  },
+  {
+   "name": "结果",
+   "state": "next"
+  }
+ ],
+ "groups": [
+  {
+   "id": "t1",
+   "name": "Tier 1 核心必考区",
+   "note": "占考题 75% 以上，未来两周优先刷透"
+  },
+  {
+   "id": "t2",
+   "name": "Tier 2 常规重点模板区",
+   "note": "常规重点，掌握固定模板"
+  },
+  {
+   "id": "lp",
+   "name": "行为题",
+   "note": "同一轮里不要用同一个故事回答两道题。"
+  },
+  {
+   "id": "mk",
+   "name": "最后冲刺模拟",
+   "note": "两轮模拟隔天做，做完再复盘"
+  }
+ ],
+ "steps": [
+  {
+   "group": "t1",
+   "name": "网格与图搜索",
+   "blocks": [
+    {
+     "id": "lc200",
+     "kind": "lc",
+     "short": "200",
+     "title": "200 Number of Islands",
+     "url": "https://leetcode.com/problems/number-of-islands/"
+    },
+    {
+     "id": "lc695",
+     "kind": "lc",
+     "short": "695",
+     "title": "695 Max Area of Island",
+     "url": "https://leetcode.com/problems/max-area-of-island/",
+     "note": "DFS 返回连通块面积累加"
+    },
+    {
+     "id": "lc994",
+     "kind": "lc",
+     "short": "994",
+     "title": "994 Rotting Oranges",
+     "url": "https://leetcode.com/problems/rotting-oranges/",
+     "note": "多源 BFS 按层计时"
+    },
+    {
+     "id": "lc207",
+     "kind": "lc",
+     "short": "207",
+     "title": "207 Course Schedule",
+     "url": "https://leetcode.com/problems/course-schedule/"
+    },
+    {
+     "id": "lc210",
+     "kind": "lc",
+     "short": "210",
+     "title": "210 Course Schedule II",
+     "url": "https://leetcode.com/problems/course-schedule-ii/",
+     "note": "BFS 入度表输出拓扑顺序列表，检查结果长度判环"
+    },
+    {
+     "id": "lc133",
+     "kind": "lc",
+     "short": "133",
+     "title": "133 Clone Graph",
+     "url": "https://leetcode.com/problems/clone-graph/"
+    },
+    {
+     "id": "lc127",
+     "kind": "lc",
+     "short": "127",
+     "title": "127 Word Ladder",
+     "url": "https://leetcode.com/problems/word-ladder/",
+     "note": "字符串按位替换隐式建图 + 最短路 BFS"
+    }
+   ],
+   "note": "BFS / DFS / 拓扑排序，亚麻第一高频"
+  },
+  {
+   "group": "t1",
+   "name": "哈希表、前缀和与数组",
+   "blocks": [
+    {
+     "id": "lc1",
+     "kind": "lc",
+     "short": "1",
+     "title": "1 Two Sum",
+     "url": "https://leetcode.com/problems/two-sum/"
+    },
+    {
+     "id": "lc49",
+     "kind": "lc",
+     "short": "49",
+     "title": "49 Group Anagrams",
+     "url": "https://leetcode.com/problems/group-anagrams/"
+    },
+    {
+     "id": "lc128",
+     "kind": "lc",
+     "short": "128",
+     "title": "128 Longest Consecutive Sequence",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    },
+    {
+     "id": "lc560",
+     "kind": "lc",
+     "short": "560",
+     "title": "560 Subarray Sum Equals K",
+     "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+     "note": "前缀和加哈希表 {0: 1}，解决含负数子数组求和"
+    },
+    {
+     "id": "lc238",
+     "kind": "lc",
+     "short": "238",
+     "title": "238 Product of Array Except Self",
+     "url": "https://leetcode.com/problems/product-of-array-except-self/",
+     "note": "前后缀乘积，O(1) 额外空间"
+    }
+   ]
+  },
+  {
+   "group": "t1",
+   "name": "滑动窗口与双指针",
+   "blocks": [
+    {
+     "id": "lc3",
+     "kind": "lc",
+     "short": "3",
+     "title": "3 Longest Substring Without Repeating",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+     "id": "lc424",
+     "kind": "lc",
+     "short": "424",
+     "title": "424 Longest Repeating Character Replacement",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+     "note": "窗口长度减最高频次数不超过 k"
+    },
+    {
+     "id": "lc76",
+     "kind": "lc",
+     "short": "76",
+     "title": "76 Minimum Window Substring",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "note": "need 与 valid 达标计数，收缩最小合法窗口"
+    },
+    {
+     "id": "lc11",
+     "kind": "lc",
+     "short": "11",
+     "title": "11 Container With Most Water",
+     "url": "https://leetcode.com/problems/container-with-most-water/"
+    },
+    {
+     "id": "lc15",
+     "kind": "lc",
+     "short": "15",
+     "title": "15 3Sum",
+     "url": "https://leetcode.com/problems/3sum/",
+     "note": "排序加外层固定、内层双指针，三处去重防漏解与死循环"
+    },
+    {
+     "id": "lc42",
+     "kind": "lc",
+     "short": "42",
+     "title": "42 Trapping Rain Water",
+     "url": "https://leetcode.com/problems/trapping-rain-water/",
+     "note": "左右双指针维护 left_max 与 right_max，谁小结算谁"
+    }
+   ]
+  },
+  {
+   "group": "t1",
+   "name": "堆与区间调度",
+   "blocks": [
+    {
+     "id": "lc347",
+     "kind": "lc",
+     "short": "347",
+     "title": "347 Top K Frequent Elements",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+    },
+    {
+     "id": "lc973",
+     "kind": "lc",
+     "short": "973",
+     "title": "973 K Closest Points to Origin",
+     "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+    },
+    {
+     "id": "lc215",
+     "kind": "lc",
+     "short": "215",
+     "title": "215 Kth Largest Element in an Array",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+     "note": "大小为 k 的最小堆或快速选择"
+    },
+    {
+     "id": "lc56",
+     "kind": "lc",
+     "short": "56",
+     "title": "56 Merge Intervals",
+     "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    {
+     "id": "lc57",
+     "kind": "lc",
+     "short": "57",
+     "title": "57 Insert Interval",
+     "url": "https://leetcode.com/problems/insert-interval/"
+    },
+    {
+     "id": "lc253",
+     "kind": "lc",
+     "short": "253",
+     "title": "253 Meeting Rooms II（免费同款 2406）",
+     "url": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+     "note": "备注附原题 https://leetcode.com/problems/meeting-rooms-ii/ ，按起点排序加最小堆存结束时间"
+    },
+    {
+     "id": "lc767",
+     "kind": "lc",
+     "short": "767",
+     "title": "767 Reorganize String",
+     "url": "https://leetcode.com/problems/reorganize-string/",
+     "note": "最大堆每次取最高频字符，暂存上一轮字符防相邻"
+    },
+    {
+     "id": "lc23",
+     "kind": "lc",
+     "short": "23",
+     "title": "23 Merge k Sorted Lists",
+     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+     "note": "最小堆存 (node.val, idx, node)"
+    },
+    {
+     "id": "lc295",
+     "kind": "lc",
+     "short": "295",
+     "title": "295 Find Median from Data Stream",
+     "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+     "note": "左大顶堆、右小顶堆动态平衡"
+    }
+   ]
+  },
+  {
+   "group": "t1",
+   "name": "二叉树与二叉搜索树",
+   "blocks": [
+    {
+     "id": "lc102",
+     "kind": "lc",
+     "short": "102",
+     "title": "102 Binary Tree Level Order Traversal",
+     "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+    },
+    {
+     "id": "lc103",
+     "kind": "lc",
+     "short": "103",
+     "title": "103 Binary Tree Zigzag Level Order Traversal",
+     "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+     "note": "层序加 deque 双端按奇偶层插入，亚麻高频"
+    },
+    {
+     "id": "lc236",
+     "kind": "lc",
+     "short": "236",
+     "title": "236 Lowest Common Ancestor of a Binary Tree",
+     "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+    },
+    {
+     "id": "lc98",
+     "kind": "lc",
+     "short": "98",
+     "title": "98 Validate Binary Search Tree",
+     "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+     "note": "递归传 (low, high) 开区间上下界"
+    },
+    {
+     "id": "lc543",
+     "kind": "lc",
+     "short": "543",
+     "title": "543 Diameter of Binary Tree",
+     "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+     "note": "区分向上返回的单侧深度与更新全局直径的左右深度和"
+    },
+    {
+     "id": "lc863",
+     "kind": "lc",
+     "short": "863",
+     "title": "863 All Nodes Distance K in Binary Tree",
+     "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+     "note": "哈希表记录 parent 转无向图后按层 BFS"
+    }
+   ],
+   "note": "DFS 递归 / BFS 层序"
+  },
+  {
+   "group": "t1",
+   "name": "数据结构与 OOD 设计",
+   "blocks": [
+    {
+     "id": "lc146",
+     "kind": "lc",
+     "short": "146",
+     "title": "146 LRU Cache",
+     "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    {
+     "id": "lc155",
+     "kind": "lc",
+     "short": "155",
+     "title": "155 Min Stack",
+     "url": "https://leetcode.com/problems/min-stack/"
+    },
+    {
+     "id": "lc380",
+     "kind": "lc",
+     "short": "380",
+     "title": "380 Insert Delete GetRandom O(1)",
+     "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+     "note": "dict 记下标加 list 末尾交换删除，注意两边同步"
+    },
+    {
+     "id": "lc208",
+     "kind": "lc",
+     "short": "208",
+     "title": "208 Implement Trie (Prefix Tree)",
+     "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+    },
+    {
+     "id": "lc1268",
+     "kind": "lc",
+     "short": "1268",
+     "title": "1268 Search Suggestions System",
+     "url": "https://leetcode.com/problems/search-suggestions-system/",
+     "note": "排序加二分前缀或 Trie，亚麻搜索联想原题"
+    },
+    {
+     "id": "ood1",
+     "kind": "lc",
+     "short": "OOD 1",
+     "title": "OOD 1：Unix File Search",
+     "note": "用 ABC 写组合模式的过滤器，口述开闭原则，新增规则不改旧代码",
+     "spec": "题目：写一个类似 Unix find 的文件搜索工具。给定一个根目录和一条过滤规则，返回目录树下所有符合规则的文件。\n\n要支持的规则\n1. 按大小：文件不小于 min_size。\n2. 按扩展名：例如 .txt、.xml。\n3. 组合：AND 和 OR，并且可以嵌套，例如（大于等于 5 MB 且是 .xml）或者（是 .txt）。\n\n要写的类（Python，用 abc 模块的 ABC 和 abstractmethod）\nFileEntry：name、size、is_dir、children。目录的 children 是 FileEntry 列表，文件的 children 为空列表。\nFilter（抽象类）：match(file) 返回 bool。\nMinSizeFilter(min_size)：继承 Filter。\nExtensionFilter(ext)：继承 Filter。\nAndFilter(filters)、OrFilter(filters)：继承 Filter，内部存一组 Filter，自己也是 Filter，这就是组合模式。\nFileSearcher：search(root, rule) 遍历整棵目录树（DFS 或 BFS），返回匹配的 FileEntry 列表。\n\n先和面试官确认\n目录本身算不算结果（这里约定只返回文件）；root 是单个文件时怎么办；扩展名是否区分大小写；没有扩展名的文件怎么处理；会不会有软链接造成的环。\n\n手推用例\n空目录返回空列表；root 是单个文件；三层嵌套目录；AND 里再套一个 OR。\n\n写完用英文口述\n开闭原则：新增一种规则（例如按修改时间）只加一个 Filter 子类，FileSearcher 和已有规则都不改。再讲时间复杂度：节点数乘以规则数。"
+    },
+    {
+     "id": "ood2",
+     "kind": "lc",
+     "short": "OOD 2",
+     "title": "OOD 2：Amazon Locker / Parking Lot",
+     "note": "按最小可用尺寸分配柜格，凭码取件释放，口述如何抽离 AllocationStrategy 接口方便扩展",
+     "spec": "题目：设计 Amazon 自提柜。快递员把包裹放进柜子，系统分配一个柜格并生成取件码；顾客凭码取件，柜格随即释放。\n\n要支持的操作\n1. 存件 deposit(package)：分配能放下包裹的最小可用柜格，返回 Ticket。没有合适的柜格时明确报错或返回 None。\n2. 取件 pickup(code)：取件码有效就返回包裹并释放柜格；无效或已经用过的码要拒绝。\n\n要写的类（Python）\nSize（枚举）：SMALL、MEDIUM、LARGE，可以比较大小。\nPackage：package_id、size。\nCompartment：compartment_id、size、当前包裹；方法 is_free()、can_fit(package)、put(package)、release()。\nTicket：code、compartment，按需要加时间。\nLockerStation：柜格列表，加一个从取件码到 Ticket 的字典；方法 deposit(package)、pickup(code)。\n\n先和面试官确认\n小包裹能不能放进大柜格（这里约定可以，但优先最小的）；取件码是否要过期；同一时间会不会有多人操作。\n\n手推用例\n小柜格满了，小包裹放进中柜格；全部满了；同一个码取两次；取件后同一个柜格能再次分配。每次存取都要同步改两处：柜格状态和取件码字典。\n\n写完用英文口述\n把分配规则抽成 AllocationStrategy 接口，方法是 choose(compartments, package)。LockerStation 只依赖这个接口，以后换成按距离或按使用频率分配，不用改 LockerStation。再讲优化：每种尺寸维护一个空闲柜格队列，分配就不用扫全部柜格。\n\n换成 Parking Lot 时怎么对应\nPackage 对应 Vehicle，Compartment 对应 ParkingSpot，LockerStation 对应 ParkingLot，Ticket 仍然是 Ticket；按最小可用车位分配，离场时凭票释放，另外加计费规则。"
+    }
+   ],
+   "note": "白板手写"
+  },
+  {
+   "group": "t1",
+   "name": "栈、单调栈与字符串排序",
+   "blocks": [
+    {
+     "id": "lc20",
+     "kind": "lc",
+     "short": "20",
+     "title": "20 Valid Parentheses",
+     "url": "https://leetcode.com/problems/valid-parentheses/"
+    },
+    {
+     "id": "lc739",
+     "kind": "lc",
+     "short": "739",
+     "title": "739 Daily Temperatures",
+     "url": "https://leetcode.com/problems/daily-temperatures/"
+    },
+    {
+     "id": "lc2104",
+     "kind": "lc",
+     "short": "2104",
+     "title": "2104 Sum of Subarray Ranges",
+     "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+     "note": "单调栈算每个元素作为最大值和最小值的贡献次数，亚麻高频"
+    },
+    {
+     "id": "lc692",
+     "kind": "lc",
+     "short": "692",
+     "title": "692 Top K Frequent Words",
+     "url": "https://leetcode.com/problems/top-k-frequent-words/"
+    },
+    {
+     "id": "lc937",
+     "kind": "lc",
+     "short": "937",
+     "title": "937 Reorder Data in Log Files",
+     "url": "https://leetcode.com/problems/reorder-data-in-log-files/",
+     "note": "Python sort(key=...) 元组自定义稳定排序"
+    }
+   ]
+  },
+  {
+   "group": "t2",
+   "name": "二分查找（含二分答案）",
+   "blocks": [
+    {
+     "id": "lc33",
+     "kind": "lc",
+     "short": "33",
+     "title": "33 Search in Rotated Sorted Array",
+     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+    },
+    {
+     "id": "lc875",
+     "kind": "lc",
+     "short": "875",
+     "title": "875 Koko Eating Bananas",
+     "url": "https://leetcode.com/problems/koko-eating-bananas/"
+    },
+    {
+     "id": "lc1011",
+     "kind": "lc",
+     "short": "1011",
+     "title": "1011 Capacity To Ship Packages Within D Days",
+     "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+     "note": "亚麻包裹运输二分答案模板"
+    }
+   ]
+  },
+  {
+   "group": "t2",
+   "name": "链表指针基本功",
+   "blocks": [
+    {
+     "id": "lc206",
+     "kind": "lc",
+     "short": "206",
+     "title": "206 Reverse Linked List",
+     "url": "https://leetcode.com/problems/reverse-linked-list/"
+    },
+    {
+     "id": "lc21",
+     "kind": "lc",
+     "short": "21",
+     "title": "21 Merge Two Sorted Lists",
+     "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+    },
+    {
+     "id": "lc138",
+     "kind": "lc",
+     "short": "138",
+     "title": "138 Copy List with Random Pointer",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+    }
+   ]
+  },
+  {
+   "group": "t2",
+   "name": "回溯与基础动态规划",
+   "blocks": [
+    {
+     "id": "lc78",
+     "kind": "lc",
+     "short": "78",
+     "title": "78 Subsets",
+     "url": "https://leetcode.com/problems/subsets/"
+    },
+    {
+     "id": "lc39",
+     "kind": "lc",
+     "short": "39",
+     "title": "39 Combination Sum",
+     "url": "https://leetcode.com/problems/combination-sum/"
+    },
+    {
+     "id": "lc79",
+     "kind": "lc",
+     "short": "79",
+     "title": "79 Word Search",
+     "url": "https://leetcode.com/problems/word-search/",
+     "note": "网格回溯现场标记与恢复"
+    },
+    {
+     "id": "lc198",
+     "kind": "lc",
+     "short": "198",
+     "title": "198 House Robber",
+     "url": "https://leetcode.com/problems/house-robber/"
+    },
+    {
+     "id": "lc322",
+     "kind": "lc",
+     "short": "322",
+     "title": "322 Coin Change",
+     "url": "https://leetcode.com/problems/coin-change/"
+    },
+    {
+     "id": "lc139",
+     "kind": "lc",
+     "short": "139",
+     "title": "139 Word Break",
+     "url": "https://leetcode.com/problems/word-break/"
+    },
+    {
+     "id": "lc1143",
+     "kind": "lc",
+     "short": "1143",
+     "title": "1143 Longest Common Subsequence",
+     "url": "https://leetcode.com/problems/longest-common-subsequence/"
+    }
+   ],
+   "note": "掌握模板即可，不钻偏题"
+  },
+  {
+   "group": "lp",
+   "name": "必练基础",
+   "blocks": [
+    {
+     "id": "intro",
+     "kind": "lp",
+     "short": "自我介绍",
+     "title": "Tell me about yourself",
+     "hint": "英文，90 秒以内，念 3 遍并计时。底稿在知识库里。"
+    },
+    {
+     "id": "genai",
+     "kind": "lp",
+     "short": "GenAI",
+     "title": "How do you use and verify GenAI?",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "why",
+     "kind": "lp",
+     "short": "Why Amazon",
+     "title": "Why Amazon，加 3 个反问",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    }
+   ]
+  },
+  {
+   "group": "lp",
+   "name": "故事组 1",
+   "blocks": [
+    {
+     "id": "m1_own",
+     "kind": "lp",
+     "short": "Ownership",
+     "title": "Ownership",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m1_inv",
+     "kind": "lp",
+     "short": "Simplify",
+     "title": "Invent and Simplify",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m1_lrn",
+     "kind": "lp",
+     "short": "失败经历",
+     "title": "Learn and Be Curious：失败经历",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m1_std",
+     "kind": "lp",
+     "short": "高标准",
+     "title": "Insist on the Highest Standards",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    }
+   ]
+  },
+  {
+   "group": "lp",
+   "name": "故事组 2",
+   "blocks": [
+    {
+     "id": "m2_dive",
+     "kind": "lp",
+     "short": "Dive Deep",
+     "title": "Dive Deep",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m2_back",
+     "kind": "lp",
+     "short": "意见分歧",
+     "title": "Have Backbone：意见分歧",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m2_trust",
+     "kind": "lp",
+     "short": "Earn Trust",
+     "title": "Earn Trust：跨团队推动",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    }
+   ]
+  },
+  {
+   "group": "lp",
+   "name": "故事组 3",
+   "blocks": [
+    {
+     "id": "m3_cust",
+     "kind": "lp",
+     "short": "客户",
+     "title": "Customer Obsession",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    },
+    {
+     "id": "m3_bias",
+     "kind": "lp",
+     "short": "赶时间",
+     "title": "Bias for Action：时间紧，要取舍",
+     "hint": "英文，2 分钟以内，准备好追问。底稿在知识库里。"
+    }
+   ]
+  },
+  {
+   "group": "mk",
+   "name": "冲刺与全真模拟",
+   "blocks": [
+    {
+     "id": "redo",
+     "kind": "mk",
+     "short": "清零错题",
+     "title": "重做全部斜纹错题",
+     "hint": "不点 Run，写完做 2 分钟肉眼四项静态检查，再手动跑边界用例，把所有斜纹题清零。重做通过后，在进度墙上把那道题改成“自己做出来”。"
+    },
+    {
+     "id": "mock",
+     "kind": "mk",
+     "short": "第 1 轮模拟",
+     "title": "第 1 轮 60 分钟全真模拟",
+     "hint": "前 25 分钟：英文答 2 道 LP，从故事组 1、2 各抽一题，练三层追问。\n中间 30 分钟：纯文本、无补全，手写 1 道未做过的 Tier 1 题，并口述测试。\n最后 5 分钟：反问。"
+    },
+    {
+     "id": "mock2",
+     "kind": "mk",
+     "short": "第 2 轮模拟",
+     "title": "第 2 轮 60 分钟全真模拟",
+     "hint": "和第 1 轮隔天进行。\n前 25 分钟：换 2 道不同角度的 LP，必含紧迫截止日期或意见分歧，加 GenAI 协作追问。\n中间 30 分钟：手写 1 道图、树或 OOD 题。\n最后 5 分钟：反问。"
+    },
+    {
+     "id": "rev",
+     "kind": "mk",
+     "short": "模拟复盘",
+     "title": "模拟复盘",
+     "hint": "记下卡壳点：哪句英文卡顿、哪个边界漏判。针对性各重练一遍。"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-12-20",
+   "head": "哈希表专题：Top Amazon Questions 里的 Medium 全部刷完",
+   "next": "下一个专题按计划是滑动窗口 / 双指针：3 Longest Substring Without Repeating、11 Container With Most Water。",
+   "problems": [
+    {
+     "no": "49",
+     "pattern": "排序后的字符串（或 26 位计数）当 key，用哈希表分组",
+     "stuck": [
+      "defaultdict(list) 为什么传 list：传的是工厂函数本身，不带括号，每遇到新 key 调用一次，造一个新的空列表",
+      "list 是可变的，不能当字典的 key，要转成 tuple 或拼成字符串",
+      "复杂度 O(n·k log k) 里 k 是最长单词的长度；计数版是 O(n·k)"
+     ],
+     "title": "Group Anagrams",
+     "url": "https://leetcode.com/problems/group-anagrams/"
+    },
+    {
+     "no": "138",
+     "pattern": "旧节点 → 新节点的映射表，两遍：先建节点，再连指针",
+     "stuck": [
+      "{None: None} 防的是查表 KeyError：最后一个节点的 next、空的 random 都会拿 None 去查",
+      "old_to_new[cur.next] 是先算出 cur.next 这个旧节点，再查它的复制品",
+      "一度以为哈希表只是为了防 None：它真正的作用是找到 random 指向的节点的复制品。不用哈希表的话，要把复制品插在原节点后面（O(1) 空间）"
+     ],
+     "title": "Copy List with Random Pointer",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+    },
+    {
+     "no": "146",
+     "pattern": "哈希表（key → 节点）+ 双向链表（按使用时间排序），首尾放哑节点",
+     "stuck": [
+      "面试要会自己写双向链表，只需要 remove 和 add_to_end 两个辅助函数",
+      "OrderedDict 的 popitem(last=False) 删的是最前面，也就是最久没用的；del 是语句，不是方法",
+      "Bug：淘汰节点时只从链表删了，没从 cache 删，get 拿到已经摘下的节点，prev 是 None 就报错。两个数据结构必须同步"
+     ],
+     "title": "LRU Cache",
+     "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    {
+     "no": "767",
+     "pattern": "计数 + 最大堆，每次放剩余最多、且和上一个不同的字符",
+     "stuck": [
+      "可行条件写错了：不是两两比较差不超过 1，而是出现最多的字符不超过 (n+1)//2 次",
+      "知道能不能排，但不知道怎么排：堆里刚用过的字符先不放回，下一轮再放回",
+      "偶数位填法里，i ≥ n 时才跳到 1，不能提前设，因为最多的字符不一定能填满偶数位",
+      "max(count, key=count.get)：按 value 比大小，返回的是 key"
+     ],
+     "title": "Reorganize String",
+     "url": "https://leetcode.com/problems/reorganize-string/"
+    },
+    {
+     "no": "863",
+     "pattern": "哈希表记每个节点的 parent，把树变成无向图，再从 target 按层 BFS",
+     "stuck": [
+      "一开始想记节点出现的顺序，其实要记父节点，才能往上走，找到兄弟和祖先",
+      "按层 BFS：for _ in range(len(queue)) 处理一层，visited 防止走回头路",
+      "Bug：debug 的 print 访问了 None 的 .val；None 孩子被压进了栈；visited[nei] 应该写成 nei in visited"
+     ],
+     "title": "All Nodes Distance K in Binary Tree",
+     "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/"
+    }
+   ],
+   "status": "12 月 20 日，Top Amazon Questions 里 Hash Table 类的 Medium 已全部刷完。下面是这两天和 Claude 一起过的 5 道题，以及每道卡在哪里。",
+   "themes": [
+    "哈希表不只是用来计数和查重，还常用来给数据结构补一条边：旧 → 新、子 → 父、key → 链表节点",
+    "None 是最常见的报错来源：链表尾、叶子节点的孩子、空的 random。先看报错里的属性名和行号，再往前找 None 是从哪放进来的",
+    "同时用两个数据结构时（比如 LRU 的链表和字典），每次改动都要同步两边",
+    "Python 语法：key= 传函数本身，不带括号（sort、max、defaultdict 都是）；dict 和 set 的 key 必须不可变；{0} 是集合，{} 是字典",
+    "做过一两遍就忘是正常的：每道题记一句模式，隔 1 天、1 周、1 个月各重写一遍"
+   ],
+   "topic": "哈希表"
+  },
+  {
+   "date": "2026-12-20",
+   "head": "滑动窗口 / 双指针专题：3、11、424、15",
+   "next": "下一个专题按计划是网格搜索：200 Number of Islands、994 Rotting Oranges。",
+   "problems": [
+    {
+     "no": "3",
+     "pattern": "滑动窗口 + set：新字符重复，就从左边缩到不重复为止",
+     "stuck": [
+      "一开始只比较 s[left] 和 s[right]，条件错了：要看新进来的 c 是否已经在窗口里（反例 abcb）",
+      "改了两次才对：if s[left] in window 恒为真，改成 while 会把窗口缩空；最后改成 while c in window",
+      "缩窗口要用 while，不能用 if：重复的字符不一定在最左边，可能要连着缩好几次",
+      "dict 没有 add，加元素用 d[k] = v，add 是 set 的方法。dict 版可以让 left 直接跳到 max(left, last[c] + 1)",
+      "闭区间长度是 right - left + 1；right 从 0 开始就不用特判 len(s) <= 1"
+     ],
+     "title": "Longest Substring Without Repeating Characters",
+     "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+     "no": "11",
+     "pattern": "两头往里收，每次移动较短的那根",
+     "stuck": [
+      "(i, 0) 和 (i, height[i]) 是第 i 条竖线的下、上端点：下标是位置，值是高度",
+      "靠看历史提交才想起来。原先理解成挑最高的下标，准确说法是扔掉短板：短板配任何内侧的线，宽变小、高不超过它，面积不可能更大",
+      "移哪边宽度都只少 1，能拉开差距的只有高度"
+     ],
+     "title": "Container With Most Water",
+     "url": "https://leetcode.com/problems/container-with-most-water/"
+    },
+    {
+     "no": "424",
+     "pattern": "滑动窗口 + 窗口内计数：窗口长度 − 窗口内出现最多的字符次数 ≤ k 就合法",
+     "stuck": [
+      "想到要用 Counter，但不知道算完干嘛：要统计的是窗口里的字符，不是整个字符串，用来算要替换几个",
+      "不知道滑动窗口怎么套：窗口规则就是 窗口长度 − maxCount ≤ k",
+      "历史提交更快的原因：26 位数组比 Counter 快；windowMaxCount 增量维护，不用每次 max()；用 if，让窗口只平移不收缩",
+      "maxCount 不往下更新也对：答案只在 maxCount 变大时才会变大，过期的 max 不会让 res 算大"
+     ],
+     "title": "Longest Repeating Character Replacement",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+    },
+    {
+     "no": "15",
+     "pattern": "排序 + 固定第一个数 + 剩下两个数用双指针，O(n²)",
+     "stuck": [
+      "第一个数去重要和前一个比：nums[i] == nums[i-1]。和后一个比会丢掉 [-1, -1, 2] 这种答案",
+      "i > 0 写在 and 前面：短路求值，保证 i = 0 时不会访问 nums[-1]",
+      "担心第二个 -1 被跳过会漏答案：它的搜索范围被第一个 -1 完全包含，能找到的组合第一个都找过了",
+      "超时：外层用 while，continue 跳过了末尾的 i += 1，成了死循环。continue 之前先自增，或者直接用 for",
+      "找到答案后 L、R 也要去重，去重的 while 要带 L < R"
+     ],
+     "title": "3Sum",
+     "url": "https://leetcode.com/problems/3sum/"
+    }
+   ],
+   "status": "12 月 20 日，和 Claude 一起过了 4 道滑动窗口和双指针的题。下面是每道卡在哪里。",
+   "themes": [
+    "滑动窗口模板：right 每次进一个新元素；如果加入它会破坏窗口规则，就 while 移出 s[left]、left += 1；再加入、更新答案。每题先想清楚窗口要保持的规则是什么",
+    "判断条件看新进来的元素：窗口原本是合法的，只有新元素会破坏规则",
+    "缩窗口默认用 while；if 只在 424 那种只平移、不收缩的优化里用",
+    "两头收的双指针，关键是说清楚被扔掉的那一边为什么不可能组成更好的答案（11 扔短板，15 看和偏大还是偏小）",
+    "while 里写 continue 之前，先检查循环变量动了没有；循环变量每轮固定 +1 就用 for",
+    "Python：dict 用 d[k] = v 添加，set 用 add；and 是短路求值，常拿来写边界保护"
+   ],
+   "topic": "滑动窗口 / 双指针"
+  },
+  {
+   "date": "2026-12-21",
+   "head": "网格搜索专题：200、994（附哈希表补题 128 和今天重做的 4 道）",
+   "next": "下一个专题按计划是二叉树：102 Level Order Traversal、236 Lowest Common Ancestor。102 就是今天练的按层 BFS。",
+   "problems": [
+    {
+     "no": "128",
+     "pattern": "转成 set，只从每段的起点（num − 1 不在 set 里）往上数，O(n)",
+     "stuck": [
+      "先写排序版，不知道最长的段从中间开始怎么办：不用记起点下标，用 cur 记当前段长度，断开就重置为 1，res 取最大值",
+      "排序版要跳过重复的数：差为 0 时既不加 1，也不重置",
+      "nums.sort() 是原地排序，返回 None，所以 print 出来是 None；要拿到新列表用 sorted(nums)",
+      "不懂为什么 num − 1 在 set 里就 continue：它不是起点，从它数只能数出后半截。去掉这个判断答案不变，但会退化成 O(n²)",
+      "找的是连续序列，不是子串：只看数值，不看位置，所以可以直接转 set"
+     ],
+     "title": "Longest Consecutive Sequence",
+     "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    },
+    {
+     "no": "200",
+     "pattern": "外层扫描每个格子，遇到 '1' 就计数 +1，再用 DFS 把整座岛改成 '0'",
+     "stuck": [
+      "想到了 DFS 和访问后改成 0，但不知道怎么数岛：外层每遇到一个还没访问过的 '1'，就是一座新岛",
+      "格子是字符串 '1'，不是数字 1",
+      "入栈时就改成 '0'，不要等出栈再改，否则同一格会被重复压栈",
+      "边界判断写在访问 grid 之前，靠 and 短路防止越界"
+     ],
+     "title": "Number of Islands",
+     "url": "https://leetcode.com/problems/number-of-islands/"
+    },
+    {
+     "no": "994",
+     "pattern": "多源 BFS：所有 2 一起入队，按层扩散，一层就是一分钟；扫描时顺便数 fresh",
+     "stuck": [
+      "本来打算再扫一遍表格看还有没有 1：第一次扫描时数出 fresh，每烂一个减 1，最后看 fresh 是不是 0",
+      "minute += 1 先后放在两层 for 里面都不对，要放在处理完一整层之后",
+      "range(len(queue)) 只在 for 开始时算一次，循环里 append 不会让它变长，所以正好处理当前这一层",
+      "不加 fresh > 0 会多算 1 分钟：最后一批烂橘子也在队列里，会再空转一轮"
+     ],
+     "title": "Rotting Oranges",
+     "url": "https://leetcode.com/problems/rotting-oranges/"
+    },
+    {
+     "no": "424",
+     "pattern": "滑动窗口 + 窗口内计数",
+     "stuck": [
+      "s[left, right] 是错的，切片要用冒号：s[left:right + 1]",
+      "max(Counter) 返回的是 key（字母），取次数要用 max(cnt.values())",
+      "缩窗口时先 left += 1 再减计数，减错了字符，count 和窗口对不上，ABAB、k = 0 算出 2。谁出窗口就减谁：先减 s[left]，再 left += 1",
+      "每轮切片再重建 Counter 是 O(n)，要在循环外维护一个 Counter"
+     ],
+     "title": "Longest Repeating Character Replacement（重做）",
+     "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+    },
+    {
+     "no": "138",
+     "pattern": "旧节点 → 新节点的映射表，两遍",
+     "stuck": [
+      "新链表的头就是 old_to_new[head]，不用另外存",
+      "第二遍查表写成了 old_to_new[cur.val]：key 是节点，不是 val",
+      "next、random 直接赋成了旧节点，要查表换成复制品：old_to_new[cur.next]",
+      "打印对象显示的是地址：给类加 __repr__；LeetCode 自带的类可以在类外写 Node.__repr__ = ..."
+     ],
+     "title": "Copy List with Random Pointer（重做）",
+     "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+    },
+    {
+     "no": "146",
+     "pattern": "哈希表 + 双向链表",
+     "stuck": [
+      "_move_to_end 里 tail 少写了 self.，在执行到 print 之前就报了 NameError，所以打印不出来",
+      "put 先存进 cache 再判断 key 在不在，条件永远为真；要分 key 已存在和新 key 两种情况",
+      "淘汰时 del self.cache[key] 删成了新 key，要删 self.head.next 的 key，这就是 Node 要存 key 的原因",
+      "调试时按链表顺序打印，同时打印 cache 的 key，两边对不上一眼就能看出来"
+     ],
+     "title": "LRU Cache（重做）",
+     "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    {
+     "no": "863",
+     "pattern": "哈希表记 parent，再从 target 按层 BFS",
+     "stuck": [
+      "建 parent 的循环里写成了 root.left / root.right，栈只增不减，死循环；改了 append 又漏了 parent 那两行，导致 KeyError",
+      "for nei in (...) and nei not in target：for 后面不能直接跟条件，过滤要放进循环里的 if；而且应该查 visited，不是 target",
+      "nei and ... 已经挡住了 None：叶子的孩子和根的 parent 都是 None",
+      "报 KeyError 先把字典打印出来，看里面到底有哪些 key"
+     ],
+     "title": "All Nodes Distance K in Binary Tree（重做）",
+     "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/"
+    }
+   ],
+   "status": "12 月 21 日，做完网格搜索的 200、994，补上哈希表专题剩下的 128。上午还重做了 424、138、146、863，重做时又踩到的坑也记在下面。",
+   "themes": [
+    "网格题的框架：外层扫描每个格子，内层把一整块连通区域标记完。只问有几块，DFS（栈）就行；问几步、几分钟，要用 BFS 按层走",
+    "按层 BFS：for _ in range(len(queue)) 处理一层，计数放在这一层处理完之后；range 只在开始时算一次",
+    "树和图的循环里出现 root 基本都是 bug，循环里只该用当前的 node",
+    "两个数据结构要同步：滑动窗口的 count 和窗口、LRU 的链表和 cache。谁离开，就先更新谁的记录",
+    "调试三招：先看报错的行号；对象打印成地址就加 __repr__；遇到 KeyError 先把字典的 key 打印出来",
+    "Python：原地修改的方法返回 None（sort、append、reverse）；切片用冒号；max 作用在 dict 上，比较的是 key"
+   ],
+   "topic": "网格搜索"
+  }
+ ],
+ "later": []
+}

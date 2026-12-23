@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>备战 Amazon 面试</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;
+--bg: #0e1116;--ink: #eef1f5;--soft: #a3adba;--line: #2a313b;
+--lc: #0a5cff;--lp: #d9301c;--mk: #ffb400;--lc0: #17274a;--lp0: #42201b;--mk0: #40330f;
+--focus: #fff}
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#12151a;--soft:#565e69;--line:#dfe3e8;--lc0:#e3ecff;--lp0:#ffe6e1;--mk0:#fff0cc;--focus:#12151a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.in{max-width:1180px;margin:auto;padding-inline:max(18px,env(safe-area-inset-left,0px)) max(18px,env(safe-area-inset-right,0px))}
+header{background:var(--lc);color:#fff;padding-block:calc(24px + env(safe-area-inset-top,0px)) 22px}
+header .in{display:grid;gap:18px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 28px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:800;text-wrap:balance}
+#status{margin-top:8px;max-width:34em}
+#total{font-size:20px;font-weight:600;white-space:nowrap}#total b{font-size:56px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+#stages{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px}
+#stages li{font-size:14px;line-height:1.3}#stages i{display:block;height:12px;margin-bottom:7px;background:#ffffff40}
+#stages .done i{background:#fff}#stages .now i{background:var(--mk)}#stages .now{font-weight:800}
+main{display:grid;gap:44px;padding-block:32px 56px}
+h2{font-size:26px;line-height:1.15;font-weight:800}
+.hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}.hd span{color:var(--soft)}
+#bar{display:flex;gap:6px;margin-bottom:16px}#bar i{flex:1;height:22px;background:var(--line);transition:background .25s}#bar .lc{background:var(--lc)}#bar .lp{background:var(--lp)}#bar .mk{background:var(--mk)}
+#cards,#pick{display:grid;gap:12px}
+.card{border:2px solid var(--c);padding:16px;display:grid;gap:12px;transition:background .25s}
+.card.lc{--c:var(--lc);--t:#fff;--z:var(--lc0)}.card.lp{--c:var(--lp);--t:#fff;--z:var(--lp0)}.card.mk{--c:var(--mk);--t:#12151a;--z:var(--mk0)}
+.card h3{font-size:20px;line-height:1.25;font-weight:800;overflow-wrap:anywhere}
+.card .k{font-size:14px;font-weight:600}
+.card a{color:inherit;font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}.card .go{display:inline-flex;align-items:center;min-height:44px}
+.pre{white-space:pre-line}.rule,.spec{font-size:15px}.rule{border-left:4px solid var(--c);padding-left:12px}.card.on .rule{border-color:currentColor}
+.spec{border-top:1px solid var(--c);padding-top:10px}.card.on .spec{border-color:currentColor}.spec h4{margin:0 0 4px;font-size:16px;font-weight:800}
+.card details{font-size:15px}.card summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:44px;display:flex;align-items:center}
+.card details p{white-space:pre-line;max-width:66ch;padding-bottom:6px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}
+.acts button{min-height:52px;border:0;background:var(--z);font-weight:600;padding:6px 8px;line-height:1.25}
+.acts button:hover{background:var(--c);color:var(--t)}
+.acts button[aria-pressed=true]{background:var(--t);color:var(--c)}.card.mk .acts button[aria-pressed=true]{color:#fff}
+.card.on{background:var(--c);color:var(--t)}.card.on .acts button:not([aria-pressed=true]){background:#ffffff2e;color:inherit}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px}
+.txt{border:0;background:none;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0;font-weight:600}
+#over{margin-top:14px;background:var(--mk);color:#12151a;padding:16px;display:grid;gap:4px}#over b{font-size:20px}
+#over button{justify-self:start;margin-top:8px;min-height:44px;border:2px solid #12151a;background:none;padding:0 18px;font-weight:600}
+#wall{display:grid;gap:26px}
+.gh{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.gh h3{font-size:18px;line-height:1.3;font-weight:800}.gh span{color:var(--soft);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.grp>p{color:var(--soft);font-size:14px;margin:2px 0 8px}
+#wall li{display:grid;grid-template-columns:26px 9em minmax(0,1fr);gap:6px;align-items:start;padding-block:5px;position:relative;font-size:14px}
+#wall li>i{width:18px;height:18px;margin-top:13px;border-radius:50%;border:4px solid var(--line);background:var(--bg);z-index:1}
+#wall li::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:6px;background:var(--line)}
+#wall li:first-child::before{top:27px}#wall li:last-child::before{bottom:auto;height:27px}#wall li:only-child::before{display:none}
+#wall li.lc{--c:var(--lc)}#wall li.lp{--c:var(--lp)}#wall li.mk{--c:var(--mk)}
+#wall li.full>i{border-color:var(--c)}#wall li.full::before{background:var(--c)}
+.nm{min-height:44px;display:flex;flex-direction:column;justify-content:center;line-height:1.35;padding-right:6px}.nm small{color:var(--soft);font-size:12px}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}
+.cells button{min-height:44px;border:0;padding:4px;font-weight:600;line-height:1.2}
+.cells .lc{background:var(--lc0)}.cells .lp{background:var(--lp0)}.cells .mk{background:var(--mk0)}
+.cells .lc.y{background:var(--lc);color:#fff}.cells .lp.y{background:var(--lp);color:#fff}.cells .mk.y{background:var(--mk);color:#12151a}
+.cells .again{background-image:repeating-linear-gradient(135deg,#0000 0 6px,#00000047 6px 12px)!important}
+.cells .sel{box-shadow:inset 0 0 0 3px var(--ink)}
+.tip{color:var(--soft);font-size:14px;margin-top:10px}
+#pick:empty{display:none}#wall #pick{grid-column:2/-1;margin-block:6px 10px;font-size:16px}
+#days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;row-gap:14px;align-items:end;min-height:110px}
+#days li{display:grid;gap:4px;justify-items:stretch;text-align:center;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+#days i{height:22px;background:var(--line)}#days .lc{background:var(--lc)}#days .lp{background:var(--lp)}#days .mk{background:var(--mk)}
+#days span{border-bottom:4px solid #0000}#days .t{color:var(--ink);font-weight:800}#days .t span{border-color:var(--mk)}
+.side{display:grid;gap:0;border-top:2px solid var(--ink)}
+.side>div{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:12px;border-bottom:1px solid var(--line)}
+.side p{font-size:14px;color:var(--soft)}
+.sw{min-height:44px;min-width:96px;border:2px solid var(--ink);background:none;font-weight:600}.sw[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.step{display:flex;align-items:center;gap:6px}.step button{width:44px;height:44px;border:2px solid var(--ink);background:none;font-size:20px;line-height:1}.step b{min-width:2ch;text-align:center;font-size:22px}
+label{display:grid;gap:8px;font-weight:600;margin-top:18px}
+label input{font-weight:400;min-height:48px;padding:0 12px;border:2px solid var(--line);background:var(--bg);width:100%;font-size:16px}
+#msg{position:fixed;inset:auto 16px calc(16px + env(safe-area-inset-bottom,0px));margin:auto;width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:10px 16px}
+[hidden]{display:none!important}
+.rv{display:grid;gap:18px}.rv+.rv{margin-top:32px}
+.rv h3{font-size:22px;line-height:1.25;font-weight:800}.rv>p{max-width:70ch}
+.rvl{display:grid;gap:10px}
+.rvl>li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:12px;border-top:2px solid var(--line);padding-top:12px}
+.rvn{background:var(--lc);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;height:44px}
+.rvl a{color:inherit;font-weight:800;text-underline-offset:3px;overflow-wrap:anywhere}
+.pat{width:fit-content;background:var(--lc0);padding:2px 8px;margin:6px 0;font-size:15px;font-weight:600}
+.stk{list-style:disc;padding-left:1.2em;font-size:15px;display:grid;gap:4px}
+.rvt{background:var(--mk0);padding:16px}.rvt h4{font-size:18px;font-weight:800;margin:0 0 8px}.rvt ol{margin:0;padding-left:1.3em;display:grid;gap:6px}
+.rvx{border-left:6px solid var(--mk);padding:4px 0 4px 12px;font-weight:600}
+@media(min-width:860px){.rvl{grid-template-columns:1fr 1fr;gap:14px 40px}}
+@media(min-width:860px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 56px}.wide{grid-column:1/-1}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px 56px;align-items:start}.two label{margin-top:0}}
+@media(max-width:700px){#days{grid-template-columns:repeat(7,minmax(0,1fr));row-gap:16px}}
+@media(max-width:480px){#stages li{font-size:13px}#wall li{grid-template-columns:22px 6.6em minmax(0,1fr)}.cells{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}.cells .lp,.cells .mk{font-size:13px;padding:4px 1px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="top"><div><h1>备战 Amazon 面试</h1><p id="status">正在读取计划</p></div><p id="total"></p></div>
+  <ul id="stages"></ul>
+</div></header>
+<main class="in">
+  <section aria-labelledby="h-today">
+    <div class="hd"><h2 id="h-today">今天</h2><span id="count"></span></div>
+    <div id="bar" aria-hidden="true"></div>
+    <div id="cards"></div>
+    <div id="over" hidden><b>今天的量做完了，可以收工。</b><span>想继续就再拿一块，算多做的。</span><button id="more">再来一块</button></div>
+  </section>
+  <section aria-labelledby="h-wall">
+    <div class="hd"><h2 id="h-wall">进度墙</h2><span id="redo"></span></div>
+    <div id="wall"></div>
+    <p class="tip">蓝色是题，红色是英文行为题，黄色是模拟。带斜纹的要重做。点任意一格，在那一行下面看内容、补记或改结果。</p>
+    <div id="pick"></div>
+  </section>
+  <section class="wide" aria-labelledby="h-rev" id="rev-sec" hidden>
+    <div class="hd"><h2 id="h-rev">专题复盘</h2><span>做过哪些、卡在哪</span></div>
+    <div id="rev"></div>
+  </section>
+  <section class="wide" aria-labelledby="h-days">
+    <div class="hd"><h2 id="h-days">每天做了几块</h2><span id="sum"></span></div>
+    <ul id="days"></ul>
+  </section>
+  <section class="wide" aria-labelledby="h-side">
+    <div class="hd"><h2 id="h-side">顺手做的</h2><span>不算进上面的进度</span></div>
+    <div class="two">
+      <div class="side">
+        <div><div><b>Karpathy 神经网络课</b><p>慢线，每天最多 1 块</p></div><button class="sw" id="slow" aria-pressed="false">没做</button></div>
+        <div><div><b>投递实习</b><p>有余力再投</p></div><div class="step"><button id="a-" aria-label="投递减一">−</button><b id="apps">0</b><button id="a+" aria-label="投递加一">+</button></div></div>
+      </div>
+      <div><label for="say">今天卡在哪，写一句（可以不写）<input id="say" maxlength="300" autocomplete="off"></label><div class="side" id="later" style="margin-top:18px"></div></div>
+    </div>
+  </section>
+</main>
+<div id="msg" role="status" hidden></div>
+<script>
+{
+const LC_RULE='计时 25 分钟，关掉自动补全，全程英文出声讲思路（先讲数据结构选择与时间、空间复杂度，确认后再写代码）。写完严禁直接点 Run：先做 2 分钟肉眼静态检查（1. 类属性有无漏写 self.；2. 双数据结构增删是否同步；3. None 边界如空节点、链表尾有无判空；4. while 循环里 continue 前指针是否移动），再手写 2 个测试用例（含空输入或单元素边界）逐行推演，最后点 Submit 看能否一次通过。';
+const $=s=>document.getElementById(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich=s=>esc(s).replace(/https:\/\/[^\s<，。）]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const plus=(s,n)=>{const p=s.split('-').map(Number);return ymd(new Date(p[0],p[1]-1,p[2]+n))};
+const gap=(a,b)=>Math.round((new Date(b)-new Date(a))/864e5);
+const today=()=>ymd(new Date());
+const RES={lc:[['solo','自己做出来'],['hint','看了提示'],['fail','没做出来']],lp:[['solo','念熟了'],['hint','写出来了'],['fail','开了个头']],mk:[['solo','做完了'],['fail','做了一半']]};
+const KIND={lc:'编程题，LiveCode 白板',lp:'行为题，英文',mk:'模拟和复盘'};
+// 正式记录在 data/done.json。mine 是这台设备上点过、还没进正式记录的；同一块谁的时间新用谁的。
+const load=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==='object'?v:null}catch{return null}};
+const keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const K={mine:'board_mine_v1',log:'board_log_v1'};
+let plan=null,official={},mine=load(K.mine)||{},done={},log=load(K.log)||{},extra=0,pick='',tm=0,day0=today();
+const stamp=r=>Date.parse(r?.changed||r?.at||0)||0;
+function combine(){done={...official};for(const id in mine){
+  if(official[id]&&stamp(official[id])>=stamp(mine[id])){delete mine[id];continue}
+  if(mine[id].gone)delete done[id];else done[id]=mine[id]}keep(K.mine,mine)}
+const say=m=>{$('msg').textContent=m;$('msg').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('msg').hidden=true,3500)};
+const blocks=()=>(plan.steps||[]).flatMap(s=>s.blocks.map(b=>({...b,step:s.name})));
+const isOn=b=>!!done[b.id];
+const again=b=>isOn(b)&&b.kind==='lc'&&done[b.id].result!=='solo';
+const quota=d=>plan.light?.[d]??plan.perDay??3;
+// 每 3 块配 2 道题加 1 道行为题；题按进度墙顺序取，一边用完就用另一边补，模拟放最后。
+function todays(){const t=today(),all=blocks(),did=all.filter(b=>done[b.id]?.day===t),left=all.filter(b=>!isOn(b));
+  const pool={lc:[],lp:[],mk:[]};left.forEach(b=>pool[b.kind].push(b));
+  let nl=did.filter(b=>b.kind==='lc').length,np=did.filter(b=>b.kind==='lp').length;const ids=new Set(did.map(b=>b.id));
+  for(let n=quota(t)+extra-did.length;n>0;n--){
+    const want=nl>=2*(np+1)?['lp','lc','mk']:['lc','lp','mk'],k=want.find(x=>pool[x].length);if(!k)break;
+    ids.add(pool[k].shift().id);if(k==='lc')nl++;if(k==='lp')np++}
+  return all.filter(b=>ids.has(b.id))}
+const open=new Set();
+function card(b,p){const r=done[b.id],o=RES[b.kind];
+  const when=r?(r.day===today()?'今天 ':r.day.slice(5).replace('-','月')+'日 ')+(r.at?new Date(r.at).toTimeString().slice(0,5):''):'';
+  return `<article class="card ${b.kind}${r?' on':''}"><div><p class="k">${esc(b.step)}，${KIND[b.kind]}</p><h3>${esc(b.title)}</h3></div>`+
+  (b.url?.startsWith('https://')?`<div><a class="go" href="${esc(b.url)}" target="_blank" rel="noopener">打开题目</a></div>`:'')+
+  (b.note?`<p class="nt"><b>这道题：</b>${rich(b.note)}</p>`:'')+
+  (b.kind==='lc'?`<p class="rule">${LC_RULE}</p>`:'')+
+  (b.hint?`<p class="pre">${rich(b.hint)}</p>`:'')+
+  (b.spec?`<div class="spec"><h4>题面</h4><p class="pre">${rich(b.spec)}</p></div>`:'')+
+  (b.detail?`<details data-d="${p+b.id}"${open.has(p+b.id)?' open':''}><summary>看说明</summary><p>${rich(b.detail)}</p></details>`:'')+
+  `<div class="acts">${o.map(([k,l])=>`<button id="${p}${b.id}-${k}" data-b="${b.id}" data-r="${k}" aria-pressed="${r?.result===k}">${l}</button>`).join('')}</div>`+
+  (r?`<div class="row"><span>记下了，${when}</span><button class="txt" id="${p}${b.id}-undo" data-b="${b.id}" data-r="">撤销</button></div>`:'')+`</article>`}
+const cell=b=>{const r=done[b.id],w=r?RES[b.kind].find(x=>x[0]===r.result)?.[1]:'还没做';
+  return `<button id="w-${b.id}" data-p="${b.id}" class="${b.kind}${r?' y':''}${again(b)?' again':''}${pick===b.id?' sel':''}" aria-expanded="${pick===b.id}" aria-label="${esc(b.title)}，${w}">${esc(b.short)}</button>`};
+const line=s=>`<li class="${s.blocks[0]?.kind||'lc'}${s.blocks.every(isOn)?' full':''}"><i></i><div class="nm">${esc(s.name)}${s.note?`<small>${esc(s.note)}</small>`:''}</div><div class="cells">${s.blocks.map(cell).join('')}</div></li>`;
+const pk=$('pick'),home=pk.parentNode;
+function wall(all){
+  home.append(pk);
+  const gs=plan.groups||[{name:'',note:''}];
+  $('wall').innerHTML=gs.map(g=>{const ss=plan.steps.filter(s=>s.group===g.id),bs=ss.flatMap(s=>s.blocks);
+    return `<div class="grp">${g.name?`<div class="gh"><h3>${esc(g.name)}</h3><span>${bs.filter(isOn).length} / ${bs.length}</span></div><p>${esc(g.note)}</p>`:''}<ul>${ss.map(line).join('')}</ul></div>`}).join('');
+  const pb=all.find(b=>b.id===pick);pk.innerHTML=pb?card(pb,'p-'):'';
+  if(pb)$('w-'+pb.id).closest('li').append(pk)}
+function draw(){
+  if(!plan)return;
+  const f=document.activeElement?.id,all=blocks(),n=all.filter(isOn).length,t=today(),td=todays(),dn=td.filter(isOn).length,q=quota(t);
+  $('status').textContent=plan.status||'';$('total').innerHTML=`<b>${n}</b> / ${all.length} 块`;
+  $('stages').innerHTML=(plan.stages||[]).map(s=>`<li class="${esc(s.state)}"><i></i>${esc(s.name)}</li>`).join('');
+  $('count').textContent=`做完 ${dn} 块，今天的量是 ${q} 块`;
+  const order=[...td].sort((a,b)=>isOn(b)-isOn(a));
+  $('bar').innerHTML=order.map(b=>`<i class="${isOn(b)?b.kind:''}"></i>`).join('');
+  $('cards').innerHTML=[...td].sort((a,b)=>isOn(a)-isOn(b)).map(b=>card(b,'t-')).join('')||'<p>全部做完了。</p>';
+  $('over').hidden=!(dn>=q&&dn===td.length&&n<all.length);
+  const rd=all.filter(again).length;$('redo').textContent=rd?`${rd} 道题要重做`:'';
+  wall(all);
+  const s0=plan.start,len=Math.max(gap(s0,plan.end),gap(s0,t))+1;let h='',act=0;
+  for(let i=0;i<len;i++){const d=plus(s0,i),bs=all.filter(b=>done[b.id]?.day===d),pad=Math.max(0,quota(d)-bs.length);if(bs.length)act++;
+    h+=`<li class="${d===t?'t':''}" aria-label="${d}，${bs.length} 块">${'<i></i>'.repeat(pad)}${bs.map(b=>`<i class="${b.kind}"></i>`).join('')}<span>${+d.slice(5,7)}/${+d.slice(8)}</span></li>`}
+  $('days').innerHTML=h;$('sum').textContent=act?`已经有 ${act} 天动手了`:'';
+  const L=log[t]||{};$('slow').setAttribute('aria-pressed',!!L.slow);$('slow').textContent=L.slow?'做了':'没做';$('apps').textContent=L.apps||0;
+  if(document.activeElement!==$('say'))$('say').value=L.say||'';
+  const R=plan.reviews||[];$('rev-sec').hidden=!R.length;
+  $('rev').innerHTML=R.map(r=>`<article class="rv"><div><h3>${esc(r.head)}</h3></div><p>${esc(r.status)}</p>`+
+    `<ul class="rvl">${(r.problems||[]).map(p=>`<li><div class="rvn">${esc(p.no)}</div><div>`+
+      (p.url?.startsWith('https://')?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:`<b>${esc(p.title)}</b>`)+
+      `<p class="pat">模式：${esc(p.pattern)}</p><ul class="stk">${(p.stuck||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div></li>`).join('')}</ul>`+
+    (r.themes?.length?`<div class="rvt"><h4>共通的卡点</h4><ol>${r.themes.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div>`:'')+
+    (r.next?`<p class="rvx">${esc(r.next)}</p>`:'')+`</article>`).join('');
+  $('later').innerHTML=(plan.later||[]).map(x=>`<div><div><b>${esc(x.name)}</b><p>${esc(x.text)}</p></div></div>`).join('');
+  if(f&&document.activeElement?.id!==f)$(f)?.focus({preventScroll:true});
+}
+function mark(id,r){const now=new Date().toISOString(),old=done[id];
+  mine[id]=r?{...(old||{day:today(),at:now}),result:r,changed:now}:{gone:1,at:now};
+  if(!r&&!official[id])delete mine[id];
+  const ok=keep(K.mine,mine);combine();draw();
+  say(ok?'只记在这台设备上。告诉 AI 才会进正式记录。':'没保存上：浏览器不允许本机存储。')}
+function note(ch){const d=today();log[d]={date:d,...log[d],...ch};keep(K.log,log);draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.b)mark(b.dataset.b,b.dataset.r);
+  else if(b.dataset.p){pick=pick===b.dataset.p?'':b.dataset.p;draw();if(pick)pk.scrollIntoView({block:'nearest'})}
+  else if(b.id==='more'){extra=todays().filter(isOn).length-quota(today())+1;draw()}
+  else if(b.id==='slow')note({slow:!log[today()]?.slow});
+  else if(b.id==='a+'||b.id==='a-')note({apps:Math.max(0,(log[today()]?.apps||0)+(b.id==='a+'?1:-1))})});
+document.addEventListener('toggle',e=>{const k=e.target.dataset?.d;if(k)e.target.open?open.add(k):open.delete(k)},true);
+$('say').addEventListener('input',e=>note({say:e.target.value}));
+setInterval(()=>{if(today()!==day0){day0=today();extra=0;draw()}},6e4);
+const get=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(f+' 返回 '+r.status);return r.json()};
+(async()=>{try{[plan,official]=await Promise.all([get('plan.json'),get('done.json')]);combine();draw()}
+  catch(e){$('status').textContent='读不到数据：'+e.message}})();
+}
+</script>
+</body>
+</html>
