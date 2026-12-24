@@ -106,6 +106,80 @@
   },
   {
    "group": "t1",
+   "name": "堆与区间调度",
+   "blocks": [
+    {
+     "id": "lc347",
+     "kind": "lc",
+     "short": "347",
+     "title": "347 Top K Frequent Elements",
+     "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+    },
+    {
+     "id": "lc973",
+     "kind": "lc",
+     "short": "973",
+     "title": "973 K Closest Points to Origin",
+     "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+    },
+    {
+     "id": "lc215",
+     "kind": "lc",
+     "short": "215",
+     "title": "215 Kth Largest Element in an Array",
+     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+     "note": "大小为 k 的最小堆或快速选择"
+    },
+    {
+     "id": "lc56",
+     "kind": "lc",
+     "short": "56",
+     "title": "56 Merge Intervals",
+     "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    {
+     "id": "lc57",
+     "kind": "lc",
+     "short": "57",
+     "title": "57 Insert Interval",
+     "url": "https://leetcode.com/problems/insert-interval/"
+    },
+    {
+     "id": "lc253",
+     "kind": "lc",
+     "short": "253",
+     "title": "253 Meeting Rooms II（免费同款 2406）",
+     "url": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+     "note": "备注附原题 https://leetcode.com/problems/meeting-rooms-ii/ ，按起点排序加最小堆存结束时间"
+    },
+    {
+     "id": "lc767",
+     "kind": "lc",
+     "short": "767",
+     "title": "767 Reorganize String",
+     "url": "https://leetcode.com/problems/reorganize-string/",
+     "note": "最大堆每次取最高频字符，暂存上一轮字符防相邻"
+    },
+    {
+     "id": "lc23",
+     "kind": "lc",
+     "short": "23",
+     "title": "23 Merge k Sorted Lists",
+     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+     "note": "最小堆存 (node.val, idx, node)"
+    },
+    {
+     "id": "lc295",
+     "kind": "lc",
+     "short": "295",
+     "title": "295 Find Median from Data Stream",
+     "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+     "note": "左大顶堆、右小顶堆动态平衡"
+    }
+   ]
+  },
+  {
+   "group": "t1",
    "name": "网格与图搜索",
    "blocks": [
     {
@@ -204,80 +278,6 @@
      "title": "238 Product of Array Except Self",
      "url": "https://leetcode.com/problems/product-of-array-except-self/",
      "note": "前后缀乘积，O(1) 额外空间"
-    }
-   ]
-  },
-  {
-   "group": "t1",
-   "name": "堆与区间调度",
-   "blocks": [
-    {
-     "id": "lc347",
-     "kind": "lc",
-     "short": "347",
-     "title": "347 Top K Frequent Elements",
-     "url": "https://leetcode.com/problems/top-k-frequent-elements/"
-    },
-    {
-     "id": "lc973",
-     "kind": "lc",
-     "short": "973",
-     "title": "973 K Closest Points to Origin",
-     "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
-    },
-    {
-     "id": "lc215",
-     "kind": "lc",
-     "short": "215",
-     "title": "215 Kth Largest Element in an Array",
-     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
-     "note": "大小为 k 的最小堆或快速选择"
-    },
-    {
-     "id": "lc56",
-     "kind": "lc",
-     "short": "56",
-     "title": "56 Merge Intervals",
-     "url": "https://leetcode.com/problems/merge-intervals/"
-    },
-    {
-     "id": "lc57",
-     "kind": "lc",
-     "short": "57",
-     "title": "57 Insert Interval",
-     "url": "https://leetcode.com/problems/insert-interval/"
-    },
-    {
-     "id": "lc253",
-     "kind": "lc",
-     "short": "253",
-     "title": "253 Meeting Rooms II（免费同款 2406）",
-     "url": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
-     "note": "备注附原题 https://leetcode.com/problems/meeting-rooms-ii/ ，按起点排序加最小堆存结束时间"
-    },
-    {
-     "id": "lc767",
-     "kind": "lc",
-     "short": "767",
-     "title": "767 Reorganize String",
-     "url": "https://leetcode.com/problems/reorganize-string/",
-     "note": "最大堆每次取最高频字符，暂存上一轮字符防相邻"
-    },
-    {
-     "id": "lc23",
-     "kind": "lc",
-     "short": "23",
-     "title": "23 Merge k Sorted Lists",
-     "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
-     "note": "最小堆存 (node.val, idx, node)"
-    },
-    {
-     "id": "lc295",
-     "kind": "lc",
-     "short": "295",
-     "title": "295 Find Median from Data Stream",
-     "url": "https://leetcode.com/problems/find-median-from-data-stream/",
-     "note": "左大顶堆、右小顶堆动态平衡"
     }
    ]
   },
@@ -1004,8 +1004,8 @@
   },
   {
    "date": "2026-12-23",
-   "head": "滑动窗口和双指针专题：3、424、76、11、15（42 只过了思路）",
-   "next": "下一题是 42 Trapping Rain Water：先写三遍扫描的版本，通过后再压缩成双指针。",
+   "head": "滑动窗口和双指针专题：3、424、76、11、15、42",
+   "next": "下一个专题是堆与区间调度，先做 347 和 973。",
    "problems": [
     {
      "no": "3",
@@ -1069,17 +1069,21 @@
     },
     {
      "no": "42",
-     "title": "Trapping Rain Water（只过了思路，还没写代码）",
+     "title": "Trapping Rain Water",
      "url": "https://leetcode.com/problems/trapping-rain-water/",
      "pattern": "每根柱子头顶的水，等于左边最高和右边最高里较小的那个，减去自己的高度，负数算 0",
      "stuck": [
       "一开始没有思路：不要想整个能装多少，只想一根柱子头顶有多少水",
       "卡在右边最高每次都要重算：单独从右往左走一遍就行，和 238 的左右两遍是同一个结构",
-      "下标当 key 用数组就够，不需要哈希表"
+      "下标当 key 用数组就够，不需要哈希表",
+      "左右最高一开始没有跟着更新，两个数组和输入一模一样",
+      "加的是整个水面高度，忘了减柱子自己的高度，例子一输出 9，应该是 6",
+      "两个循环漏了最边上的柱子，最高的柱子在两头时会算错，例子一测不出来，例子二才能测出来",
+      "O(1) 空间的双指针：哪边的最高更小，哪边的水面就已经定了，先算那边再往里移。另一边没看完也没关系，它只会更高"
      ]
     }
    ],
-   "status": "12 月 23 日，3、424、76、11、15 都写了代码并提交通过。42 只讨论了思路，还没写代码，所以没有算完成。下面是思路和容易犯的错。",
+   "status": "12 月 23 日，3、424、76、11、15、42 都写了代码并提交通过。下面是思路和容易犯的错。",
    "themes": [
     "计数的定义要和窗口对得上：left 每右移一步，就要减掉离开的那个字符",
     "缩窗口用 while，不用 if，这次又错了一遍",
