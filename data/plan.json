@@ -1195,6 +1195,98 @@
     "区间题先看是否排好序，再想当前这个和谁比、什么时候能确定放进答案"
    ],
    "topic": "堆 / 区间"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "二叉树与二叉搜索树",
+   "head": "二叉树专题：102、103、236、98、543、863（附重做的 76、11）",
+   "status": "12 月 26 日，二叉树这 6 道都写了代码并提交通过。上午还复习了滑动窗口与双指针的 3、424、76、11，下面记了 76 和 11 又踩到的坑。",
+   "problems": [
+    {
+     "no": "102",
+     "title": "Binary Tree Level Order Traversal",
+     "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+     "pattern": "按层 BFS，每层先固定 len(queue)，这一层取完再把结果放进答案",
+     "stuck": []
+    },
+    {
+     "no": "103",
+     "title": "Binary Tree Zigzag Level Order Traversal",
+     "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+     "pattern": "队列和 102 完全一样，奇数层把值从左边放进这一层的结果",
+     "stuck": [
+      "想用深度的奇偶决定从队列哪边取：孩子已经加进队列，从右边取会先拿到下一层的节点",
+      "又用奇偶决定孩子加到队列哪边，结果下一层混进了当前层。队列只管从左到右，深度只管这一层的答案怎么摆",
+      "depth += 1 要放在一整层处理完之后，不能放进内层 for，也不能放在它前面",
+      "这一层的结果用 deque 存，放进答案时用 list() 转，deque 不支持切片"
+     ]
+    },
+    {
+     "no": "236",
+     "title": "Lowest Common Ancestor of a Binary Tree",
+     "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+     "pattern": "递归：遇到 p 或 q 就返回自己，左右都有结果时当前节点就是答案，否则返回有结果的那一边",
+     "stuck": []
+    },
+    {
+     "no": "98",
+     "title": "Validate Binary Search Tree",
+     "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+     "pattern": "递归时带上 (low, high)，每个节点只检查自己在不在范围里，左子树换上界，右子树换下界",
+     "stuck": [
+      "一开始检查的是孩子，不是当前节点。孩子的事交给递归，当前节点只检查自己",
+      "上下界传成了同一个数，祖先的限制也丢了。每次只换一边，另一边照旧传下去",
+      "左右子树的结果算出来没有用，最后固定返回 True，例子能过是碰巧。要返回 left and right",
+      "只比较父子不够，[5,4,6,null,null,3,7] 里的 3 比祖父 5 小"
+     ]
+    },
+    {
+     "no": "543",
+     "title": "Diameter of Binary Tree",
+     "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+     "pattern": "返回的是深度，记录的是直径：每个节点用左深度加右深度更新答案，再返回较深的一边加 1",
+     "stuck": [
+      "把题目做成了求深度。例子一的深度和直径都是 3，能过是碰巧，[1,2] 就错了",
+      "max 只留一边，但最长的路要从左边上来再从右边下去，两边都要，所以更新答案用相加",
+      "拆法：每条路都有一个最高点，把每个节点都当一次最高点，取最大的",
+      "记录答案的变量在外层函数，内层要写 nonlocal"
+     ]
+    },
+    {
+     "no": "863",
+     "title": "All Nodes Distance K in Binary Tree",
+     "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+     "pattern": "哈希表记 parent，把树变成无向图，再从 target 按层 BFS，走 k 层后队列里剩下的就是答案",
+     "stuck": []
+    },
+    {
+     "no": "76",
+     "title": "Minimum Window Substring（重做）",
+     "url": "https://leetcode.com/problems/minimum-window-substring/",
+     "pattern": "滑动窗口求最短，用一个数记有几种字符达标",
+     "stuck": [
+      "加了“没超过需要的次数才计数”的条件，多出来的字符没被记住，AAB 找 AB 会算成 AAB。在 target 里就一直加",
+      "只要移出 target 里的字符就减达标数，减早了。减完以后小于需要的次数才减，这一处 23 号也错过"
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Container With Most Water（重做）",
+     "url": "https://leetcode.com/problems/container-with-most-water/",
+     "pattern": "两头往中间走，每次移动短的那根",
+     "stuck": [
+      "把较短的高度存进了 height，覆盖了输入的列表，报错 int 不能用下标取值。换个变量名"
+     ]
+    }
+   ],
+   "themes": [
+    "例子能过不代表写对了：98 和 543 的错误版本都碰巧过了例子。提交前自己加一个只有一边的树，再加一个单节点",
+    "写递归前先用一句话说清楚：这个函数返回什么。返回值不一定就是题目的答案",
+    "信息往下传用参数，98 的范围就是这样；信息往上交用返回值，543 的深度就是这样",
+    "递归的返回值要接住并且用上，算完不用等于没检查",
+    "按层 BFS 的队列永远左边出、右边进，题目对顺序的要求放到结果里处理"
+   ],
+   "next": "滑动窗口与双指针还差重做 15 和 42。之后回到堆与区间调度，补上 253 和 23。"
   }
  ],
  "later": []
