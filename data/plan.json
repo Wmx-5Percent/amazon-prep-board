@@ -43,7 +43,7 @@
   {
    "id": "lp",
    "name": "行为题",
-   "note": "点题卡看英文问题、练习记录和下次重点。红色表示有记录，跟读和脱稿试讲都可继续巩固。同一轮尽量换故事。"
+   "note": "12 月 28 日复盘：2 题比较稳定，7 题还需打磨，5 题未独立练整题。点题卡看分级和练习重点。红色表示有过打卡。"
   },
   {
    "id": "mk",
@@ -558,7 +558,7 @@
      "kind": "lp",
      "short": "自我介绍",
      "title": "Tell me about yourself.",
-     "note": "12/27 已脱稿试讲。",
+     "note": "还需打磨 · 12/27 已脱稿试讲。",
      "hint": "限时 90 秒。只保留一项成果，结尾讲清想做什么、为什么适合这个岗位。"
     },
     {
@@ -566,7 +566,7 @@
      "kind": "lp",
      "short": "技术沟通",
      "title": "Tell me about a time you explained a technical idea to a nontechnical audience.",
-     "note": "12/26 已用英文复述。",
+     "note": "还需打磨 · 12/26 已用英文复述。",
      "hint": "用一个前后对比讲清变化，再说明听众能据此做什么决定。"
     },
     {
@@ -574,7 +574,7 @@
      "kind": "lp",
      "short": "团队合作",
      "title": "Tell me about a time you worked with people from different teams toward a common goal. What was your role?",
-     "note": "Earn Trust。已选好素材，待英文首答。",
+     "note": "未独立练整题 · Earn Trust。已选好素材，待英文首答。",
      "hint": "先讲共同目标，再分清自己的贡献、谁做决定、谁负责实施。追问如何争取其他团队的支持。"
     },
     {
@@ -582,7 +582,7 @@
      "kind": "lp",
      "short": "意见分歧",
      "title": "Tell me about a time you and a teammate had different priorities. How did you get aligned?",
-     "note": "Have Backbone。12/26 已跟读和复述。",
+     "note": "还需打磨 · Have Backbone。12/26 已跟读和复述。",
      "hint": "先说双方的判断，再讲什么新证据让团队重新评估优先级。"
     }
    ]
@@ -596,7 +596,7 @@
      "kind": "lp",
      "short": "紧迫期限",
      "title": "Tell me about a time you had a tight deadline. How did you decide what to prioritize?",
-     "note": "Bias for Action / Deliver Results。12/27 已脱稿试讲。",
+     "note": "还需打磨 · Bias for Action / Deliver Results。12/27 已脱稿试讲。",
      "hint": "开头说清期限和取舍依据，结尾交代是否按时交付、其他工作如何推进。"
     },
     {
@@ -604,7 +604,7 @@
      "kind": "lp",
      "short": "风险决策",
      "title": "Tell me about a time you took a calculated risk. How did you decide it was worth taking?",
-     "note": "Bias for Action / Ownership。12/27 已脱稿试讲。",
+     "note": "还需打磨 · Bias for Action / Ownership。12/27 已脱稿试讲。",
      "hint": "分清决策前已知的信息和行动后的验证，最后准确说明成果。"
     },
     {
@@ -612,7 +612,7 @@
      "kind": "lp",
      "short": "深入调查",
      "title": "Tell me about a time you dug into data to find the root cause of a problem. How did you validate your findings?",
-     "note": "Dive Deep。已梳理中文思路并有英文稿，待英文首答。",
+     "note": "未独立练整题 · Dive Deep。已梳理中文思路并有英文稿，待英文首答。",
      "hint": "从最初的矛盾讲起，区分观察值与推算值，解释如何交叉验证。"
     }
    ]
@@ -626,7 +626,7 @@
      "kind": "lp",
      "short": "客户需求",
      "title": "Tell me about a time you went above and beyond for a customer.",
-     "note": "Customer Obsession。12/27 已脱稿试讲并修订。",
+     "note": "比较稳定 · Customer Obsession。12/27 已脱稿试讲并修订。",
      "hint": "讲清用户原来的请求、真正想做的事、反馈如何改变方案和实际使用效果。"
     },
     {
@@ -634,7 +634,7 @@
      "kind": "lp",
      "short": "主动承担",
      "title": "Tell me about a time you took initiative beyond your formal role.",
-     "note": "Ownership。12/26 已脱稿试讲。",
+     "note": "还需打磨 · Ownership。12/26 已脱稿试讲。",
      "hint": "说明原本负责什么、自己主动多做了哪一步，再讲给团队带来的改变。"
     },
     {
@@ -642,7 +642,7 @@
      "kind": "lp",
      "short": "简化流程",
      "title": "Tell me about a process you simplified for others. What did you change?",
-     "note": "Invent and Simplify。已有素材，待单独作答。",
+     "note": "未独立练整题 · Invent and Simplify。已有素材，待单独作答。",
      "hint": "对比用户以前和现在要做的步骤，说明简化后如何保持质量。"
     }
    ]
@@ -656,7 +656,7 @@
      "kind": "lp",
      "short": "失败复盘",
      "title": "Tell me about a time your first technical approach failed. What did you change and learn?",
-     "note": "Learn and Be Curious。12/26 已脱稿试讲。",
+     "note": "比较稳定 · Learn and Be Curious。12/26 已脱稿试讲。",
      "hint": "直接讲初版的失败信号、自己的判断、改动和验证结果。"
     },
     {
@@ -664,7 +664,7 @@
      "kind": "lp",
      "short": "技术验证",
      "title": "What was the hardest technical problem you faced, and how did you check that your solution worked?",
-     "note": "Insist on the Highest Standards。12/25 已跟读并回答验证追问。",
+     "note": "还需打磨 · Insist on the Highest Standards。12/25 已跟读并回答验证追问。",
      "hint": "用两种检查说明各自能证明什么，以及如何处理不确定的结果。"
     },
     {
@@ -672,7 +672,7 @@
      "kind": "lp",
      "short": "使用 AI",
      "title": "How do you use generative AI at work and verify its output?",
-     "note": "已练过输出验证追问，待独立回答完整问题。",
+     "note": "未独立练整题 · 已练过输出验证追问，待独立回答完整问题。",
      "hint": "讲清如何分工、检查错误和决定采用结果，准备一个验证生成代码的例子。"
     },
     {
@@ -680,7 +680,7 @@
      "kind": "lp",
      "short": "求职动机",
      "title": "Why Amazon, and why this SDE internship?",
-     "note": "准备三个反问，待英文首答。",
+     "note": "未独立练整题 · 准备三个反问，待英文首答。",
      "hint": "结合一项具体岗位职责，说明自己想学什么，过去的经历能怎样帮到团队。"
     }
    ]
@@ -721,6 +721,39 @@
   }
  ],
  "reviews": [
+  {
+   "date": "2026-12-28",
+   "head": "行为题口述状态 · 12 月 28 日",
+   "status": "根据已记录的口述复盘。比较稳定表示能复述主要行动和结果，尚未计时验收。这次分级不改变原有打卡。",
+   "problems": [
+    {
+     "no": "2 题",
+     "title": "比较稳定",
+     "pattern": "客户需求、失败复盘",
+     "stuck": [
+      "下次换一种问法，保持主线清楚，限时两分钟。"
+     ]
+    },
+    {
+     "no": "7 题",
+     "title": "还需打磨",
+     "pattern": "自我介绍、主动承担、技术验证、技术沟通、意见分歧、紧迫期限、风险决策",
+     "stuck": [
+      "自我介绍压到 90 秒。主动承担和意见分歧要说清自己的行动。",
+      "技术验证讲清证据边界，技术沟通用具体例子。紧迫期限说清是否按时交付，风险决策区分决策依据和事后验证。"
+     ]
+    },
+    {
+     "no": "5 题",
+     "title": "未独立练整题",
+     "pattern": "团队合作、深入调查、简化流程、使用 AI、求职动机",
+     "stuck": [
+      "选好素材、已有稿或答过局部追问，都保留为待整题练习。"
+     ]
+    }
+   ],
+   "next": "下次从团队合作开始，先独立讲一遍，再练深入调查。"
+  },
   {
    "date": "2026-12-27",
    "head": "行为面试复盘 · 12 月 25 至 27 日",
